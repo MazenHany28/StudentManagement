@@ -1,0 +1,49 @@
+﻿@WebApplication1_HostAddress = https://localhost:7214
+
+GET {{WebApplication1_HostAddress}}/minimalAPI
+
+###
+
+@Ssn=5
+GET {{WebApplication1_HostAddress}}/api/Students/{{Ssn}}
+
+###
+
+DELETE {{WebApplication1_HostAddress}}/api/students/{{Ssn}}
+
+###
+
+GET {{WebApplication1_HostAddress}}/api/students/{Ssn:int}?Ssn={{Ssn}}
+
+###
+
+@Name=string
+GET {{WebApplication1_HostAddress}}/api/Students/{{Name}}
+
+###
+
+GET {{WebApplication1_HostAddress}}/api/students/{Name:alpha}?Name={{Name}}
+
+###
+
+PUT {{WebApplication1_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  //Student
+}
+
+###
+
+POST {{WebApplication1_HostAddress}}/api/students
+Content-Type: application/json
+
+{
+  //Student
+}
+
+###
+
+GET {{WebApplication1_HostAddress}}/api/students
+
+###
